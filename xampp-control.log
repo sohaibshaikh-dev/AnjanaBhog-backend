@@ -1,0 +1,1590 @@
+4:19:08 PM  [main] 	Initializing Control Panel
+4:19:08 PM  [main] 	Windows Version:  Enterprise  64-bit
+4:19:08 PM  [main] 	XAMPP Version: 8.2.12
+4:19:08 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+4:19:08 PM  [main] 	You are not running with administrator rights! This will work for
+4:19:08 PM  [main] 	most application stuff but whenever you do something with services
+4:19:08 PM  [main] 	there will be a security dialogue or things will break! So think 
+4:19:08 PM  [main] 	about running this application with administrator rights!
+4:19:08 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+4:19:08 PM  [main] 	Checking for prerequisites
+4:19:08 PM  [main] 	All prerequisites found
+4:19:08 PM  [main] 	Initializing Modules
+4:19:08 PM  [main] 	Starting Check-Timer
+4:19:08 PM  [main] 	Control Panel Ready
+4:19:10 PM  [Apache] 	Attempting to start Apache app...
+4:19:10 PM  [Apache] 	Status change detected: running
+4:19:17 PM  [mysql] 	Attempting to start MySQL app...
+4:19:18 PM  [mysql] 	Status change detected: running
+4:19:24 PM  [Apache] 	Attempting to stop Apache (PID: 3024)
+4:19:24 PM  [Apache] 	Attempting to stop Apache (PID: 4836)
+4:19:24 PM  [Apache] 	Status change detected: stopped
+4:19:25 PM  [mysql] 	Attempting to stop MySQL app...
+4:19:25 PM  [mysql] 	Status change detected: stopped
+7:19:32 PM  [main] 	Deinitializing Modules
+7:19:32 PM  [main] 	Deinitializing Control Panel
+
+5:01:17 PM  [main] 	Initializing Control Panel
+5:01:17 PM  [main] 	Windows Version:  Enterprise  64-bit
+5:01:17 PM  [main] 	XAMPP Version: 8.2.12
+5:01:17 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+5:01:17 PM  [main] 	You are not running with administrator rights! This will work for
+5:01:17 PM  [main] 	most application stuff but whenever you do something with services
+5:01:17 PM  [main] 	there will be a security dialogue or things will break! So think 
+5:01:17 PM  [main] 	about running this application with administrator rights!
+5:01:17 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+5:01:17 PM  [main] 	Checking for prerequisites
+5:01:19 PM  [main] 	All prerequisites found
+5:01:19 PM  [main] 	Initializing Modules
+5:01:19 PM  [main] 	Starting Check-Timer
+5:01:19 PM  [main] 	Control Panel Ready
+5:01:21 PM  [Apache] 	Attempting to start Apache app...
+5:01:21 PM  [Apache] 	Status change detected: running
+5:01:22 PM  [mysql] 	Attempting to start MySQL app...
+5:01:24 PM  [mysql] 	Status change detected: running
+9:30:24 PM  [Apache] 	Attempting to stop Apache (PID: 19888)
+9:30:24 PM  [Apache] 	Attempting to stop Apache (PID: 17708)
+9:30:24 PM  [Apache] 	Status change detected: stopped
+9:30:25 PM  [mysql] 	Attempting to stop MySQL app...
+9:30:25 PM  [mysql] 	Status change detected: stopped
+9:38:17 PM  [main] 	Deinitializing Modules
+9:38:17 PM  [main] 	Deinitializing Control Panel
+
+12:41:29 PM  [main] 	Initializing Control Panel
+12:41:29 PM  [main] 	Windows Version:  Enterprise  64-bit
+12:41:29 PM  [main] 	XAMPP Version: 8.2.12
+12:41:29 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+12:41:29 PM  [main] 	You are not running with administrator rights! This will work for
+12:41:29 PM  [main] 	most application stuff but whenever you do something with services
+12:41:29 PM  [main] 	there will be a security dialogue or things will break! So think 
+12:41:29 PM  [main] 	about running this application with administrator rights!
+12:41:29 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+12:41:29 PM  [main] 	Checking for prerequisites
+12:41:30 PM  [main] 	All prerequisites found
+12:41:30 PM  [main] 	Initializing Modules
+12:41:30 PM  [main] 	Starting Check-Timer
+12:41:30 PM  [main] 	Control Panel Ready
+12:41:32 PM  [Apache] 	Attempting to start Apache app...
+12:41:32 PM  [Apache] 	Status change detected: running
+12:41:32 PM  [mysql] 	Attempting to start MySQL app...
+12:41:34 PM  [mysql] 	Status change detected: running
+1:24:17 PM  [mysql] 	Attempting to stop MySQL app...
+1:24:17 PM  [mysql] 	Status change detected: stopped
+1:24:18 PM  [Apache] 	Attempting to stop Apache (PID: 22216)
+1:24:18 PM  [Apache] 	Attempting to stop Apache (PID: 10000)
+1:24:18 PM  [Apache] 	Status change detected: stopped
+3:10:51 PM  [Apache] 	Attempting to start Apache app...
+3:10:51 PM  [Apache] 	Status change detected: running
+3:10:51 PM  [mysql] 	Attempting to start MySQL app...
+3:10:51 PM  [mysql] 	Status change detected: running
+5:09:04 PM  [mysql] 	Attempting to stop MySQL app...
+5:09:04 PM  [Apache] 	Attempting to stop Apache (PID: 19764)
+5:09:04 PM  [Apache] 	Attempting to stop Apache (PID: 16896)
+5:09:04 PM  [mysql] 	Status change detected: stopped
+5:09:05 PM  [Apache] 	Status change detected: stopped
+10:23:22 PM  [main] 	Deinitializing Modules
+10:23:22 PM  [main] 	Deinitializing Control Panel
+
+6:20:11 PM  [main] 	Initializing Control Panel
+6:20:11 PM  [main] 	Windows Version:  Enterprise  64-bit
+6:20:11 PM  [main] 	XAMPP Version: 8.2.12
+6:20:11 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+6:20:11 PM  [main] 	You are not running with administrator rights! This will work for
+6:20:11 PM  [main] 	most application stuff but whenever you do something with services
+6:20:11 PM  [main] 	there will be a security dialogue or things will break! So think 
+6:20:11 PM  [main] 	about running this application with administrator rights!
+6:20:11 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+6:20:11 PM  [main] 	Checking for prerequisites
+6:20:12 PM  [main] 	All prerequisites found
+6:20:12 PM  [main] 	Initializing Modules
+6:20:12 PM  [main] 	Starting Check-Timer
+6:20:12 PM  [main] 	Control Panel Ready
+6:20:14 PM  [Apache] 	Attempting to start Apache app...
+6:20:14 PM  [Apache] 	Status change detected: running
+6:20:14 PM  [mysql] 	Attempting to start MySQL app...
+6:20:16 PM  [mysql] 	Status change detected: running
+9:30:49 PM  [Apache] 	Attempting to stop Apache (PID: 18924)
+9:30:50 PM  [Apache] 	Attempting to stop Apache (PID: 13788)
+9:30:50 PM  [Apache] 	Status change detected: stopped
+9:30:50 PM  [mysql] 	Attempting to stop MySQL app...
+9:30:50 PM  [mysql] 	Status change detected: stopped
+11:08:49 PM  [main] 	Deinitializing Modules
+11:08:49 PM  [main] 	Deinitializing Control Panel
+
+12:11:42 PM  [main] 	Initializing Control Panel
+12:11:42 PM  [main] 	Windows Version:  Enterprise  64-bit
+12:11:42 PM  [main] 	XAMPP Version: 8.2.12
+12:11:42 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+12:11:42 PM  [main] 	You are not running with administrator rights! This will work for
+12:11:42 PM  [main] 	most application stuff but whenever you do something with services
+12:11:42 PM  [main] 	there will be a security dialogue or things will break! So think 
+12:11:42 PM  [main] 	about running this application with administrator rights!
+12:11:42 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+12:11:42 PM  [main] 	Checking for prerequisites
+12:11:44 PM  [main] 	All prerequisites found
+12:11:44 PM  [main] 	Initializing Modules
+12:11:44 PM  [main] 	Starting Check-Timer
+12:11:44 PM  [main] 	Control Panel Ready
+12:11:47 PM  [Apache] 	Attempting to start Apache app...
+12:11:47 PM  [Apache] 	Status change detected: running
+12:11:47 PM  [mysql] 	Attempting to start MySQL app...
+12:11:49 PM  [mysql] 	Status change detected: running
+2:33:19 PM  [Apache] 	Attempting to stop Apache (PID: 11152)
+2:33:19 PM  [Apache] 	Attempting to stop Apache (PID: 19952)
+2:33:20 PM  [Apache] 	Status change detected: stopped
+2:33:20 PM  [mysql] 	Attempting to stop MySQL app...
+2:33:20 PM  [mysql] 	Status change detected: stopped
+8:19:29 PM  [main] 	Deinitializing Modules
+8:19:29 PM  [main] 	Deinitializing Control Panel
+
+6:57:39 PM  [main] 	Initializing Control Panel
+6:57:39 PM  [main] 	Windows Version:  Enterprise  64-bit
+6:57:39 PM  [main] 	XAMPP Version: 8.2.12
+6:57:39 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+6:57:39 PM  [main] 	Running with Administrator rights - good!
+6:57:39 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+6:57:39 PM  [main] 	Checking for prerequisites
+6:57:39 PM  [main] 	All prerequisites found
+6:57:39 PM  [main] 	Initializing Modules
+6:57:39 PM  [main] 	Starting Check-Timer
+6:57:39 PM  [main] 	Control Panel Ready
+6:57:50 PM  [mysql] 	Uninstalling service...
+6:57:50 PM  [mysql] 	Successful!
+6:57:52 PM  [mysql] 	Attempting to start MySQL app...
+6:59:06 PM  [mysql] 	Attempting to start MySQL app...
+6:59:09 PM  [mysql] 	Installing service...
+6:59:10 PM  [mysql] 	Successful!
+6:59:14 PM  [Apache] 	Installing service...
+6:59:15 PM  [Apache] 	Successful!
+6:59:17 PM  [Apache] 	Attempting to start Apache service...
+6:59:17 PM  [mysql] 	Attempting to start MySQL service...
+6:59:18 PM  [Apache] 	Status change detected: running
+6:59:18 PM  [mysql] 	Status change detected: running
+6:59:23 PM  [mysql] 	Status change detected: stopped
+6:59:23 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+6:59:23 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+6:59:23 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+6:59:23 PM  [mysql] 	Press the Logs button to view error logs and check
+6:59:23 PM  [mysql] 	the Windows Event Viewer for more clues
+6:59:23 PM  [mysql] 	If you need more help, copy and post this
+6:59:23 PM  [mysql] 	entire log window on the forums
+7:03:14 PM  [mysql] 	Attempting to start MySQL service...
+7:03:14 PM  [mysql] 	Status change detected: running
+7:03:14 PM  [Apache] 	Attempting to stop Apache service...
+7:03:16 PM  [Apache] 	Attempting to stop Apache service...
+7:03:17 PM  [Apache] 	Status change detected: stopped
+7:03:19 PM  [mysql] 	Status change detected: stopped
+7:03:19 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:03:19 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:03:19 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:03:19 PM  [mysql] 	Press the Logs button to view error logs and check
+7:03:19 PM  [mysql] 	the Windows Event Viewer for more clues
+7:03:19 PM  [mysql] 	If you need more help, copy and post this
+7:03:19 PM  [mysql] 	entire log window on the forums
+7:04:03 PM  [Apache] 	Attempting to start Apache service...
+7:04:03 PM  [mysql] 	Attempting to start MySQL service...
+7:04:04 PM  [Apache] 	Status change detected: running
+7:04:04 PM  [mysql] 	Status change detected: running
+7:04:08 PM  [mysql] 	Status change detected: stopped
+7:04:08 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:04:08 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:04:08 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:04:08 PM  [mysql] 	Press the Logs button to view error logs and check
+7:04:08 PM  [mysql] 	the Windows Event Viewer for more clues
+7:04:08 PM  [mysql] 	If you need more help, copy and post this
+7:04:08 PM  [mysql] 	entire log window on the forums
+7:06:29 PM  [mysql] 	Attempting to start MySQL service...
+7:06:30 PM  [mysql] 	Status change detected: running
+7:06:30 PM  [Apache] 	Attempting to stop Apache service...
+7:06:33 PM  [Apache] 	Attempting to stop Apache service...
+7:06:33 PM  [Apache] 	Status change detected: stopped
+7:06:33 PM  [mysql] 	Attempting to stop MySQL service...
+7:06:35 PM  [mysql] 	Status change detected: stopped
+7:07:23 PM  [Apache] 	Attempting to start Apache service...
+7:07:24 PM  [mysql] 	Attempting to start MySQL service...
+7:07:24 PM  [Apache] 	Status change detected: running
+7:07:24 PM  [mysql] 	Status change detected: running
+7:07:24 PM  [mysql] 	Attempting to stop MySQL service...
+7:07:29 PM  [mysql] 	Status change detected: stopped
+7:07:39 PM  [mysql] 	Attempting to start MySQL service...
+7:07:40 PM  [mysql] 	Status change detected: running
+7:07:44 PM  [mysql] 	Status change detected: stopped
+7:07:44 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:07:44 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:07:45 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:07:45 PM  [mysql] 	Press the Logs button to view error logs and check
+7:07:45 PM  [mysql] 	the Windows Event Viewer for more clues
+7:07:45 PM  [mysql] 	If you need more help, copy and post this
+7:07:45 PM  [mysql] 	entire log window on the forums
+7:08:20 PM  [mysql] 	Attempting to start MySQL service...
+7:08:21 PM  [mysql] 	Status change detected: running
+7:08:26 PM  [mysql] 	Status change detected: stopped
+7:08:26 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:08:26 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:08:26 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:08:26 PM  [mysql] 	Press the Logs button to view error logs and check
+7:08:26 PM  [mysql] 	the Windows Event Viewer for more clues
+7:08:26 PM  [mysql] 	If you need more help, copy and post this
+7:08:26 PM  [mysql] 	entire log window on the forums
+7:08:36 PM  [Apache] 	Attempting to stop Apache service...
+7:08:39 PM  [Apache] 	Status change detected: stopped
+7:08:40 PM  [Apache] 	Attempting to start Apache service...
+7:08:41 PM  [Apache] 	Status change detected: running
+7:08:41 PM  [mysql] 	Attempting to start MySQL service...
+7:08:42 PM  [mysql] 	Status change detected: running
+7:08:46 PM  [mysql] 	Status change detected: stopped
+7:08:46 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:08:46 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:08:46 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:08:46 PM  [mysql] 	Press the Logs button to view error logs and check
+7:08:46 PM  [mysql] 	the Windows Event Viewer for more clues
+7:08:46 PM  [mysql] 	If you need more help, copy and post this
+7:08:46 PM  [mysql] 	entire log window on the forums
+7:08:47 PM  [main] 	Executing "d:\xampp\mysql"
+7:10:04 PM  [mysql] 	Attempting to start MySQL service...
+7:10:04 PM  [mysql] 	Status change detected: running
+7:10:09 PM  [mysql] 	Status change detected: stopped
+7:10:09 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:10:09 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:10:09 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:10:09 PM  [mysql] 	Press the Logs button to view error logs and check
+7:10:09 PM  [mysql] 	the Windows Event Viewer for more clues
+7:10:09 PM  [mysql] 	If you need more help, copy and post this
+7:10:09 PM  [mysql] 	entire log window on the forums
+7:10:16 PM  [Apache] 	Attempting to stop Apache service...
+7:10:18 PM  [Apache] 	Status change detected: stopped
+7:10:24 PM  [mysql] 	Uninstalling service...
+7:10:24 PM  [mysql] 	Successful!
+7:10:26 PM  [mysql] 	Attempting to start MySQL app...
+7:10:32 PM  [mysql] 	Attempting to start MySQL app...
+7:10:58 PM  [Apache] 	Attempting to start Apache service...
+7:10:59 PM  [Apache] 	Status change detected: running
+7:11:01 PM  [mysql] 	Attempting to start MySQL app...
+7:11:01 PM  [mysql] 	Status change detected: running
+7:11:01 PM  [mysql] 	Status change detected: stopped
+7:11:01 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:11:01 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:11:01 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:11:01 PM  [mysql] 	Press the Logs button to view error logs and check
+7:11:01 PM  [mysql] 	the Windows Event Viewer for more clues
+7:11:01 PM  [mysql] 	If you need more help, copy and post this
+7:11:01 PM  [mysql] 	entire log window on the forums
+7:11:06 PM  [mysql] 	Installing service...
+7:11:06 PM  [mysql] 	Successful!
+7:11:07 PM  [mysql] 	Attempting to start MySQL service...
+7:11:08 PM  [mysql] 	Status change detected: running
+7:11:13 PM  [mysql] 	Status change detected: stopped
+7:11:13 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:11:13 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:11:13 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:11:13 PM  [mysql] 	Press the Logs button to view error logs and check
+7:11:13 PM  [mysql] 	the Windows Event Viewer for more clues
+7:11:13 PM  [mysql] 	If you need more help, copy and post this
+7:11:13 PM  [mysql] 	entire log window on the forums
+7:11:19 PM  [Apache] 	Attempting to stop Apache service...
+7:11:21 PM  [Apache] 	Status change detected: stopped
+7:11:21 PM  [main] 	Deinitializing Modules
+7:11:21 PM  [main] 	Deinitializing Control Panel
+
+7:30:10 PM  [main] 	Initializing Control Panel
+7:30:10 PM  [main] 	Windows Version:  Enterprise  64-bit
+7:30:10 PM  [main] 	XAMPP Version: 8.2.12
+7:30:10 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+7:30:10 PM  [main] 	Running with Administrator rights - good!
+7:30:10 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+7:30:10 PM  [main] 	Checking for prerequisites
+7:30:10 PM  [main] 	All prerequisites found
+7:30:10 PM  [main] 	Initializing Modules
+7:30:10 PM  [Apache] 	XAMPP Apache Service is already running on port 80
+7:30:10 PM  [Apache] 	XAMPP Apache Service is already running on port 443
+7:30:10 PM  [main] 	Starting Check-Timer
+7:30:10 PM  [main] 	Control Panel Ready
+7:30:16 PM  [Apache] 	Attempting to stop Apache service...
+7:30:18 PM  [Apache] 	Status change detected: stopped
+10:13:01 PM  [main] 	Deinitializing Modules
+10:13:01 PM  [main] 	Deinitializing Control Panel
+
+4:20:17 PM  [main] 	Initializing Control Panel
+4:20:17 PM  [main] 	Windows Version:  Enterprise  64-bit
+4:20:17 PM  [main] 	XAMPP Version: 8.2.12
+4:20:17 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+4:20:17 PM  [main] 	You are not running with administrator rights! This will work for
+4:20:17 PM  [main] 	most application stuff but whenever you do something with services
+4:20:17 PM  [main] 	there will be a security dialogue or things will break! So think 
+4:20:17 PM  [main] 	about running this application with administrator rights!
+4:20:17 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+4:20:17 PM  [main] 	Checking for prerequisites
+4:20:17 PM  [main] 	All prerequisites found
+4:20:17 PM  [main] 	Initializing Modules
+4:20:17 PM  [mysql] 	MySQL Service detected with wrong path
+4:20:17 PM  [mysql] 	Change XAMPP MySQL and Control Panel settings or
+4:20:17 PM  [mysql] 	Uninstall/disable the other service manually first
+4:20:17 PM  [mysql] 	Found Path: C:\xampp\mysql\bin\mysqld.exe --defaults-file=c:\xampp\mysql\bin\my.ini mysql
+4:20:17 PM  [mysql] 	Expected Path: d:\xampp\mysql\bin\mysqld.exe --defaults-file=d:\xampp\mysql\bin\my.ini mysql
+4:20:17 PM  [mysql] 	Problem detected!
+4:20:17 PM  [mysql] 	Port 3306 in use by "C:\xampp\mysql\bin\mysqld.exe --defaults-file=c:\xampp\mysql\bin\my.ini mysql"!
+4:20:17 PM  [mysql] 	MySQL WILL NOT start without the configured ports free!
+4:20:17 PM  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+4:20:17 PM  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+4:20:17 PM  [main] 	Starting Check-Timer
+4:20:17 PM  [main] 	Control Panel Ready
+4:20:19 PM  [main] 	Deinitializing Modules
+4:20:19 PM  [main] 	Deinitializing Control Panel
+
+7:24:40 PM  [main] 	Initializing Control Panel
+7:24:40 PM  [main] 	Windows Version:  Enterprise  64-bit
+7:24:40 PM  [main] 	XAMPP Version: 8.2.12
+7:24:40 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+7:24:40 PM  [main] 	Running with Administrator rights - good!
+7:24:40 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+7:24:40 PM  [main] 	Checking for prerequisites
+7:24:40 PM  [main] 	All prerequisites found
+7:24:40 PM  [main] 	Initializing Modules
+7:24:40 PM  [main] 	Starting Check-Timer
+7:24:40 PM  [main] 	Control Panel Ready
+7:24:42 PM  [Apache] 	Attempting to start Apache app...
+7:24:42 PM  [Apache] 	Status change detected: running
+7:24:46 PM  [mysql] 	Attempting to start MySQL app...
+7:24:46 PM  [mysql] 	Status change detected: running
+7:24:47 PM  [mysql] 	Status change detected: stopped
+7:24:47 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:24:47 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:24:47 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:24:47 PM  [mysql] 	Press the Logs button to view error logs and check
+7:24:47 PM  [mysql] 	the Windows Event Viewer for more clues
+7:24:47 PM  [mysql] 	If you need more help, copy and post this
+7:24:47 PM  [mysql] 	entire log window on the forums
+7:24:51 PM  [mysql] 	Installing service...
+7:24:52 PM  [mysql] 	Successful!
+7:24:53 PM  [mysql] 	Attempting to start MySQL service...
+7:24:53 PM  [mysql] 	Status change detected: running
+7:24:58 PM  [mysql] 	Status change detected: stopped
+7:24:58 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:24:58 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:24:58 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:24:58 PM  [mysql] 	Press the Logs button to view error logs and check
+7:24:58 PM  [mysql] 	the Windows Event Viewer for more clues
+7:24:58 PM  [mysql] 	If you need more help, copy and post this
+7:24:58 PM  [mysql] 	entire log window on the forums
+7:25:02 PM  [mysql] 	Uninstalling service...
+7:25:02 PM  [mysql] 	Successful!
+7:25:04 PM  [mysql] 	Attempting to start MySQL app...
+7:25:04 PM  [mysql] 	Status change detected: running
+7:25:05 PM  [mysql] 	Status change detected: stopped
+7:25:05 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:25:05 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:25:05 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:25:05 PM  [mysql] 	Press the Logs button to view error logs and check
+7:25:05 PM  [mysql] 	the Windows Event Viewer for more clues
+7:25:05 PM  [mysql] 	If you need more help, copy and post this
+7:25:05 PM  [mysql] 	entire log window on the forums
+7:25:08 PM  [mysql] 	Installing service...
+7:25:08 PM  [mysql] 	Successful!
+7:25:09 PM  [mysql] 	Attempting to start MySQL service...
+7:25:10 PM  [mysql] 	Status change detected: running
+7:25:15 PM  [mysql] 	Status change detected: stopped
+7:25:15 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:25:15 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:25:15 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:25:15 PM  [mysql] 	Press the Logs button to view error logs and check
+7:25:15 PM  [mysql] 	the Windows Event Viewer for more clues
+7:25:15 PM  [mysql] 	If you need more help, copy and post this
+7:25:15 PM  [mysql] 	entire log window on the forums
+7:26:38 PM  [mysql] 	Uninstalling service...
+7:26:38 PM  [mysql] 	Successful!
+7:26:41 PM  [mysql] 	Installing service...
+7:26:41 PM  [mysql] 	Successful!
+7:26:43 PM  [mysql] 	Attempting to start MySQL service...
+7:26:44 PM  [mysql] 	Status change detected: running
+7:26:49 PM  [mysql] 	Status change detected: stopped
+7:26:49 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:26:49 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:26:49 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:26:49 PM  [mysql] 	Press the Logs button to view error logs and check
+7:26:49 PM  [mysql] 	the Windows Event Viewer for more clues
+7:26:49 PM  [mysql] 	If you need more help, copy and post this
+7:26:49 PM  [mysql] 	entire log window on the forums
+7:27:24 PM  [mysql] 	Attempting to start MySQL service...
+7:27:24 PM  [mysql] 	Status change detected: running
+7:27:29 PM  [mysql] 	Status change detected: stopped
+7:27:29 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:27:29 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:27:29 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:27:29 PM  [mysql] 	Press the Logs button to view error logs and check
+7:27:29 PM  [mysql] 	the Windows Event Viewer for more clues
+7:27:29 PM  [mysql] 	If you need more help, copy and post this
+7:27:29 PM  [mysql] 	entire log window on the forums
+7:27:36 PM  [mysql] 	Uninstalling service...
+7:27:36 PM  [mysql] 	Successful!
+7:27:38 PM  [mysql] 	Attempting to start MySQL app...
+7:27:58 PM  [mysql] 	Attempting to start MySQL app...
+7:28:04 PM  [mysql] 	Installing service...
+7:28:04 PM  [mysql] 	Successful!
+7:28:07 PM  [mysql] 	Attempting to start MySQL service...
+7:28:07 PM  [mysql] 	Status change detected: running
+7:28:12 PM  [mysql] 	Status change detected: stopped
+7:28:12 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:28:12 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:28:12 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:28:12 PM  [mysql] 	Press the Logs button to view error logs and check
+7:28:12 PM  [mysql] 	the Windows Event Viewer for more clues
+7:28:12 PM  [mysql] 	If you need more help, copy and post this
+7:28:12 PM  [mysql] 	entire log window on the forums
+7:28:42 PM  [main] 	Executing "d:\xampp\mysql"
+7:29:14 PM  [Apache] 	Attempting to stop Apache (PID: 15480)
+7:29:14 PM  [Apache] 	Attempting to stop Apache (PID: 16484)
+7:29:14 PM  [Apache] 	Status change detected: stopped
+7:29:21 PM  [main] 	Deinitializing Modules
+7:29:21 PM  [main] 	Deinitializing Control Panel
+
+7:29:33 PM  [main] 	Initializing Control Panel
+7:29:33 PM  [main] 	Windows Version:  Enterprise  64-bit
+7:29:33 PM  [main] 	XAMPP Version: 8.2.12
+7:29:33 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+7:29:33 PM  [main] 	Running with Administrator rights - good!
+7:29:33 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+7:29:33 PM  [main] 	Checking for prerequisites
+7:29:33 PM  [main] 	All prerequisites found
+7:29:33 PM  [main] 	Initializing Modules
+7:29:33 PM  [main] 	Starting Check-Timer
+7:29:33 PM  [main] 	Control Panel Ready
+7:29:35 PM  [Apache] 	Attempting to start Apache app...
+7:29:36 PM  [Apache] 	Status change detected: running
+7:29:37 PM  [mysql] 	Attempting to start MySQL service...
+7:29:37 PM  [mysql] 	Status change detected: running
+7:29:42 PM  [mysql] 	Status change detected: stopped
+7:29:42 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:29:42 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:29:42 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:29:42 PM  [mysql] 	Press the Logs button to view error logs and check
+7:29:42 PM  [mysql] 	the Windows Event Viewer for more clues
+7:29:42 PM  [mysql] 	If you need more help, copy and post this
+7:29:42 PM  [mysql] 	entire log window on the forums
+7:30:48 PM  [mysql] 	Uninstalling service...
+7:30:48 PM  [mysql] 	Successful!
+7:30:50 PM  [mysql] 	Attempting to start MySQL app...
+7:30:51 PM  [mysql] 	Status change detected: running
+7:30:51 PM  [mysql] 	Status change detected: stopped
+7:30:51 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:30:51 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:30:51 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:30:51 PM  [mysql] 	Press the Logs button to view error logs and check
+7:30:51 PM  [mysql] 	the Windows Event Viewer for more clues
+7:30:51 PM  [mysql] 	If you need more help, copy and post this
+7:30:51 PM  [mysql] 	entire log window on the forums
+7:30:55 PM  [mysql] 	Installing service...
+7:30:55 PM  [mysql] 	Successful!
+7:31:02 PM  [mysql] 	Attempting to start MySQL service...
+7:31:02 PM  [mysql] 	Status change detected: running
+7:31:07 PM  [mysql] 	Status change detected: stopped
+7:31:07 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:31:07 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:31:07 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:31:07 PM  [mysql] 	Press the Logs button to view error logs and check
+7:31:07 PM  [mysql] 	the Windows Event Viewer for more clues
+7:31:07 PM  [mysql] 	If you need more help, copy and post this
+7:31:07 PM  [mysql] 	entire log window on the forums
+7:34:38 PM  [mysql] 	Status change detected: running
+7:34:43 PM  [mysql] 	Status change detected: stopped
+7:34:43 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:34:43 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:34:43 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:34:43 PM  [mysql] 	Press the Logs button to view error logs and check
+7:34:43 PM  [mysql] 	the Windows Event Viewer for more clues
+7:34:43 PM  [mysql] 	If you need more help, copy and post this
+7:34:43 PM  [mysql] 	entire log window on the forums
+7:34:54 PM  [main] 	Deinitializing Modules
+7:34:54 PM  [main] 	Deinitializing Control Panel
+
+7:34:25 PM  [main] 	Initializing Control Panel
+7:34:25 PM  [main] 	Windows Version:  Enterprise  64-bit
+7:34:25 PM  [main] 	XAMPP Version: 8.2.12
+7:34:25 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+7:34:25 PM  [main] 	You are not running with administrator rights! This will work for
+7:34:25 PM  [main] 	most application stuff but whenever you do something with services
+7:34:25 PM  [main] 	there will be a security dialogue or things will break! So think 
+7:34:25 PM  [main] 	about running this application with administrator rights!
+7:34:25 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+7:34:25 PM  [main] 	Checking for prerequisites
+7:34:25 PM  [main] 	All prerequisites found
+7:34:25 PM  [main] 	Initializing Modules
+7:34:25 PM  [Apache] 	Problem detected!
+7:34:25 PM  [Apache] 	Port 80 in use by "Unable to open process" with PID 15540!
+7:34:25 PM  [Apache] 	Apache WILL NOT start without the configured ports free!
+7:34:25 PM  [Apache] 	You need to uninstall/disable/reconfigure the blocking application
+7:34:25 PM  [Apache] 	or reconfigure Apache and the Control Panel to listen on a different port
+7:34:25 PM  [Apache] 	Problem detected!
+7:34:25 PM  [Apache] 	Port 443 in use by "Unable to open process" with PID 15540!
+7:34:25 PM  [Apache] 	Apache WILL NOT start without the configured ports free!
+7:34:25 PM  [Apache] 	You need to uninstall/disable/reconfigure the blocking application
+7:34:25 PM  [Apache] 	or reconfigure Apache and the Control Panel to listen on a different port
+7:34:25 PM  [main] 	Starting Check-Timer
+7:34:25 PM  [main] 	Control Panel Ready
+7:34:26 PM  [Apache] 	Problem detected!
+7:34:26 PM  [Apache] 	Port 80 in use by "Unable to open process" with PID 15540!
+7:34:26 PM  [Apache] 	Apache WILL NOT start without the configured ports free!
+7:34:26 PM  [Apache] 	You need to uninstall/disable/reconfigure the blocking application
+7:34:26 PM  [Apache] 	or reconfigure Apache and the Control Panel to listen on a different port
+7:34:26 PM  [Apache] 	Problem detected!
+7:34:26 PM  [Apache] 	Port 443 in use by "Unable to open process" with PID 15540!
+7:34:26 PM  [Apache] 	Apache WILL NOT start without the configured ports free!
+7:34:26 PM  [Apache] 	You need to uninstall/disable/reconfigure the blocking application
+7:34:26 PM  [Apache] 	or reconfigure Apache and the Control Panel to listen on a different port
+7:34:26 PM  [Apache] 	Attempting to start Apache app...
+7:34:27 PM  [Apache] 	Status change detected: running
+7:34:27 PM  [mysql] 	Attempting to start MySQL service...
+7:34:27 PM  [Apache] 	Status change detected: stopped
+7:34:27 PM  [Apache] 	Error: Apache shutdown unexpectedly.
+7:34:27 PM  [Apache] 	This may be due to a blocked port, missing dependencies, 
+7:34:27 PM  [Apache] 	improper privileges, a crash, or a shutdown by another method.
+7:34:27 PM  [Apache] 	Press the Logs button to view error logs and check
+7:34:27 PM  [Apache] 	the Windows Event Viewer for more clues
+7:34:27 PM  [Apache] 	If you need more help, copy and post this
+7:34:27 PM  [Apache] 	entire log window on the forums
+7:34:38 PM  [mysql] 	Status change detected: running
+7:34:43 PM  [mysql] 	Status change detected: stopped
+7:34:43 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:34:43 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:34:43 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:34:43 PM  [mysql] 	Press the Logs button to view error logs and check
+7:34:43 PM  [mysql] 	the Windows Event Viewer for more clues
+7:34:43 PM  [mysql] 	If you need more help, copy and post this
+7:34:43 PM  [mysql] 	entire log window on the forums
+7:34:45 PM  [Apache] 	Problem detected!
+7:34:45 PM  [Apache] 	Port 80 in use by "Unable to open process" with PID 15540!
+7:34:45 PM  [Apache] 	Apache WILL NOT start without the configured ports free!
+7:34:45 PM  [Apache] 	You need to uninstall/disable/reconfigure the blocking application
+7:34:45 PM  [Apache] 	or reconfigure Apache and the Control Panel to listen on a different port
+7:34:45 PM  [Apache] 	Problem detected!
+7:34:45 PM  [Apache] 	Port 443 in use by "Unable to open process" with PID 15540!
+7:34:45 PM  [Apache] 	Apache WILL NOT start without the configured ports free!
+7:34:45 PM  [Apache] 	You need to uninstall/disable/reconfigure the blocking application
+7:34:45 PM  [Apache] 	or reconfigure Apache and the Control Panel to listen on a different port
+7:34:45 PM  [Apache] 	Attempting to start Apache app...
+7:34:45 PM  [Apache] 	Status change detected: running
+7:34:46 PM  [Apache] 	Status change detected: stopped
+7:34:46 PM  [Apache] 	Error: Apache shutdown unexpectedly.
+7:34:46 PM  [Apache] 	This may be due to a blocked port, missing dependencies, 
+7:34:46 PM  [Apache] 	improper privileges, a crash, or a shutdown by another method.
+7:34:46 PM  [Apache] 	Press the Logs button to view error logs and check
+7:34:46 PM  [Apache] 	the Windows Event Viewer for more clues
+7:34:46 PM  [Apache] 	If you need more help, copy and post this
+7:34:46 PM  [Apache] 	entire log window on the forums
+7:34:56 PM  [main] 	Deinitializing Modules
+7:34:56 PM  [main] 	Deinitializing Control Panel
+
+7:35:08 PM  [main] 	Initializing Control Panel
+7:35:08 PM  [main] 	Windows Version:  Enterprise  64-bit
+7:35:08 PM  [main] 	XAMPP Version: 8.2.12
+7:35:08 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+7:35:08 PM  [main] 	Running with Administrator rights - good!
+7:35:08 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+7:35:08 PM  [main] 	Checking for prerequisites
+7:35:08 PM  [main] 	All prerequisites found
+7:35:08 PM  [main] 	Initializing Modules
+7:35:08 PM  [Apache] 	XAMPP Apache is already running on port 80
+7:35:08 PM  [Apache] 	XAMPP Apache is already running on port 443
+7:35:08 PM  [main] 	Starting Check-Timer
+7:35:08 PM  [main] 	Control Panel Ready
+7:35:12 PM  [mysql] 	Attempting to start MySQL service...
+7:35:12 PM  [mysql] 	Status change detected: running
+7:35:17 PM  [mysql] 	Status change detected: stopped
+7:35:17 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:35:17 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:35:17 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:35:17 PM  [mysql] 	Press the Logs button to view error logs and check
+7:35:17 PM  [mysql] 	the Windows Event Viewer for more clues
+7:35:17 PM  [mysql] 	If you need more help, copy and post this
+7:35:17 PM  [mysql] 	entire log window on the forums
+7:35:21 PM  [mysql] 	Uninstalling service...
+7:35:21 PM  [mysql] 	Successful!
+7:35:25 PM  [mysql] 	Installing service...
+7:35:25 PM  [mysql] 	Successful!
+7:35:28 PM  [mysql] 	Attempting to start MySQL service...
+7:35:28 PM  [mysql] 	Status change detected: running
+7:35:33 PM  [mysql] 	Status change detected: stopped
+7:35:33 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:35:33 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:35:33 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:35:33 PM  [mysql] 	Press the Logs button to view error logs and check
+7:35:33 PM  [mysql] 	the Windows Event Viewer for more clues
+7:35:33 PM  [mysql] 	If you need more help, copy and post this
+7:35:33 PM  [mysql] 	entire log window on the forums
+7:35:46 PM  [main] 	Executing "d:\xampp\mysql\data"
+7:51:10 PM  [mysql] 	Uninstalling service...
+7:51:10 PM  [mysql] 	Successful!
+7:51:13 PM  [mysql] 	Installing service...
+7:51:13 PM  [mysql] 	Successful!
+7:51:15 PM  [mysql] 	Attempting to start MySQL service...
+7:51:16 PM  [mysql] 	Status change detected: running
+7:51:21 PM  [mysql] 	Status change detected: stopped
+7:51:21 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:51:21 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:51:21 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:51:21 PM  [mysql] 	Press the Logs button to view error logs and check
+7:51:21 PM  [mysql] 	the Windows Event Viewer for more clues
+7:51:21 PM  [mysql] 	If you need more help, copy and post this
+7:51:21 PM  [mysql] 	entire log window on the forums
+7:53:42 PM  [mysql] 	Attempting to start MySQL service...
+7:53:42 PM  [mysql] 	Status change detected: running
+7:53:47 PM  [mysql] 	Status change detected: stopped
+7:53:47 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:53:47 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:53:47 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:53:47 PM  [mysql] 	Press the Logs button to view error logs and check
+7:53:47 PM  [mysql] 	the Windows Event Viewer for more clues
+7:53:47 PM  [mysql] 	If you need more help, copy and post this
+7:53:47 PM  [mysql] 	entire log window on the forums
+7:54:39 PM  [mysql] 	Attempting to start MySQL service...
+7:54:39 PM  [mysql] 	Status change detected: running
+7:54:44 PM  [mysql] 	Status change detected: stopped
+7:54:44 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:54:44 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:54:44 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:54:44 PM  [mysql] 	Press the Logs button to view error logs and check
+7:54:44 PM  [mysql] 	the Windows Event Viewer for more clues
+7:54:44 PM  [mysql] 	If you need more help, copy and post this
+7:54:44 PM  [mysql] 	entire log window on the forums
+7:54:50 PM  [Apache] 	Attempting to stop Apache (PID: 15540)
+7:54:50 PM  [Apache] 	Attempting to stop Apache (PID: 17912)
+7:54:51 PM  [Apache] 	Status change detected: stopped
+7:54:57 PM  [main] 	Deinitializing Modules
+7:54:57 PM  [main] 	Deinitializing Control Panel
+
+7:55:04 PM  [main] 	Initializing Control Panel
+7:55:04 PM  [main] 	Windows Version:  Enterprise  64-bit
+7:55:04 PM  [main] 	XAMPP Version: 8.2.12
+7:55:04 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+7:55:04 PM  [main] 	You are not running with administrator rights! This will work for
+7:55:04 PM  [main] 	most application stuff but whenever you do something with services
+7:55:04 PM  [main] 	there will be a security dialogue or things will break! So think 
+7:55:04 PM  [main] 	about running this application with administrator rights!
+7:55:04 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+7:55:04 PM  [main] 	Checking for prerequisites
+7:55:04 PM  [main] 	All prerequisites found
+7:55:04 PM  [main] 	Initializing Modules
+7:55:04 PM  [main] 	Starting Check-Timer
+7:55:04 PM  [main] 	Control Panel Ready
+7:55:07 PM  [Apache] 	Attempting to start Apache app...
+7:55:08 PM  [Apache] 	Status change detected: running
+7:55:09 PM  [mysql] 	Attempting to start MySQL service...
+7:55:23 PM  [mysql] 	Status change detected: running
+7:55:28 PM  [mysql] 	Status change detected: stopped
+7:55:28 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:55:28 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:55:28 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:55:28 PM  [mysql] 	Press the Logs button to view error logs and check
+7:55:28 PM  [mysql] 	the Windows Event Viewer for more clues
+7:55:28 PM  [mysql] 	If you need more help, copy and post this
+7:55:28 PM  [mysql] 	entire log window on the forums
+7:57:17 PM  [mysql] 	Status change detected: running
+7:57:22 PM  [mysql] 	Status change detected: stopped
+7:57:22 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:57:22 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:57:22 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:57:22 PM  [mysql] 	Press the Logs button to view error logs and check
+7:57:22 PM  [mysql] 	the Windows Event Viewer for more clues
+7:57:22 PM  [mysql] 	If you need more help, copy and post this
+7:57:22 PM  [mysql] 	entire log window on the forums
+7:57:41 PM  [mysql] 	Attempting to start MySQL service...
+7:57:50 PM  [mysql] 	Status change detected: running
+7:57:55 PM  [mysql] 	Status change detected: stopped
+7:57:55 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+7:57:55 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+7:57:55 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+7:57:55 PM  [mysql] 	Press the Logs button to view error logs and check
+7:57:55 PM  [mysql] 	the Windows Event Viewer for more clues
+7:57:55 PM  [mysql] 	If you need more help, copy and post this
+7:57:55 PM  [mysql] 	entire log window on the forums
+8:01:02 PM  [mysql] 	Attempting to start MySQL service...
+8:01:15 PM  [mysql] 	Status change detected: running
+8:01:19 PM  [mysql] 	Status change detected: stopped
+8:01:19 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+8:01:19 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+8:01:19 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+8:01:19 PM  [mysql] 	Press the Logs button to view error logs and check
+8:01:19 PM  [mysql] 	the Windows Event Viewer for more clues
+8:01:19 PM  [mysql] 	If you need more help, copy and post this
+8:01:19 PM  [mysql] 	entire log window on the forums
+8:01:58 PM  [main] 	Deinitializing Modules
+8:01:58 PM  [main] 	Deinitializing Control Panel
+
+8:03:42 PM  [main] 	Initializing Control Panel
+8:03:42 PM  [main] 	Windows Version:  Enterprise  64-bit
+8:03:42 PM  [main] 	XAMPP Version: 8.2.12
+8:03:42 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+8:03:42 PM  [main] 	You are not running with administrator rights! This will work for
+8:03:42 PM  [main] 	most application stuff but whenever you do something with services
+8:03:42 PM  [main] 	there will be a security dialogue or things will break! So think 
+8:03:42 PM  [main] 	about running this application with administrator rights!
+8:03:42 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+8:03:42 PM  [main] 	Checking for prerequisites
+8:03:45 PM  [main] 	All prerequisites found
+8:03:45 PM  [main] 	Initializing Modules
+8:03:45 PM  [main] 	Starting Check-Timer
+8:03:45 PM  [main] 	Control Panel Ready
+8:03:51 PM  [Apache] 	Attempting to start Apache app...
+8:03:51 PM  [Apache] 	Status change detected: running
+8:03:52 PM  [mysql] 	Attempting to start MySQL service...
+8:04:04 PM  [mysql] 	Status change detected: running
+8:04:09 PM  [mysql] 	Status change detected: stopped
+8:04:09 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+8:04:09 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+8:04:09 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+8:04:09 PM  [mysql] 	Press the Logs button to view error logs and check
+8:04:09 PM  [mysql] 	the Windows Event Viewer for more clues
+8:04:09 PM  [mysql] 	If you need more help, copy and post this
+8:04:09 PM  [mysql] 	entire log window on the forums
+8:05:21 PM  [main] 	Deinitializing Modules
+8:05:21 PM  [main] 	Deinitializing Control Panel
+
+8:38:03 PM  [main] 	Initializing Control Panel
+8:38:03 PM  [main] 	Windows Version:  Enterprise  64-bit
+8:38:03 PM  [main] 	XAMPP Version: 8.2.12
+8:38:03 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+8:38:03 PM  [main] 	Running with Administrator rights - good!
+8:38:03 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+8:38:03 PM  [main] 	Checking for prerequisites
+8:38:03 PM  [main] 	All prerequisites found
+8:38:03 PM  [main] 	Initializing Modules
+8:38:03 PM  [main] 	Starting Check-Timer
+8:38:03 PM  [main] 	Control Panel Ready
+8:38:23 PM  [Apache] 	Attempting to start Apache app...
+8:38:23 PM  [Apache] 	Status change detected: running
+8:38:24 PM  [mysql] 	Attempting to start MySQL service...
+8:38:25 PM  [mysql] 	Status change detected: running
+8:38:30 PM  [mysql] 	Status change detected: stopped
+8:38:30 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+8:38:30 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+8:38:30 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+8:38:30 PM  [mysql] 	Press the Logs button to view error logs and check
+8:38:30 PM  [mysql] 	the Windows Event Viewer for more clues
+8:38:30 PM  [mysql] 	If you need more help, copy and post this
+8:38:30 PM  [mysql] 	entire log window on the forums
+8:38:43 PM  [mysql] 	Uninstalling service...
+8:38:43 PM  [mysql] 	Successful!
+8:38:48 PM  [mysql] 	Attempting to start MySQL app...
+8:38:48 PM  [mysql] 	Status change detected: running
+8:38:49 PM  [mysql] 	Status change detected: stopped
+8:38:49 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+8:38:49 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+8:38:49 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+8:38:49 PM  [mysql] 	Press the Logs button to view error logs and check
+8:38:49 PM  [mysql] 	the Windows Event Viewer for more clues
+8:38:49 PM  [mysql] 	If you need more help, copy and post this
+8:38:49 PM  [mysql] 	entire log window on the forums
+8:38:55 PM  [mysql] 	Installing service...
+8:38:55 PM  [mysql] 	Successful!
+8:39:04 PM  [mysql] 	Attempting to start MySQL service...
+8:39:04 PM  [mysql] 	Status change detected: running
+8:39:10 PM  [mysql] 	Status change detected: stopped
+8:39:10 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+8:39:10 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+8:39:10 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+8:39:10 PM  [mysql] 	Press the Logs button to view error logs and check
+8:39:10 PM  [mysql] 	the Windows Event Viewer for more clues
+8:39:10 PM  [mysql] 	If you need more help, copy and post this
+8:39:10 PM  [mysql] 	entire log window on the forums
+8:42:29 PM  [Apache] 	Attempting to stop Apache (PID: 1832)
+8:42:29 PM  [Apache] 	Attempting to stop Apache (PID: 1124)
+8:42:29 PM  [Apache] 	Status change detected: stopped
+8:42:38 PM  [main] 	Deinitializing Modules
+8:42:38 PM  [main] 	Deinitializing Control Panel
+
+8:37:53 PM  [main] 	Initializing Control Panel
+8:37:53 PM  [main] 	Windows Version:  Enterprise  64-bit
+8:37:53 PM  [main] 	XAMPP Version: 8.2.12
+8:37:53 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+8:37:53 PM  [main] 	You are not running with administrator rights! This will work for
+8:37:53 PM  [main] 	most application stuff but whenever you do something with services
+8:37:53 PM  [main] 	there will be a security dialogue or things will break! So think 
+8:37:53 PM  [main] 	about running this application with administrator rights!
+8:37:53 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+8:37:53 PM  [main] 	Checking for prerequisites
+8:37:53 PM  [main] 	All prerequisites found
+8:37:53 PM  [main] 	Initializing Modules
+8:37:53 PM  [main] 	Starting Check-Timer
+8:37:53 PM  [main] 	Control Panel Ready
+8:38:25 PM  [mysql] 	Status change detected: running
+8:38:30 PM  [mysql] 	Status change detected: stopped
+8:38:30 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+8:38:30 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+8:38:30 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+8:38:30 PM  [mysql] 	Press the Logs button to view error logs and check
+8:38:30 PM  [mysql] 	the Windows Event Viewer for more clues
+8:38:30 PM  [mysql] 	If you need more help, copy and post this
+8:38:30 PM  [mysql] 	entire log window on the forums
+8:39:04 PM  [mysql] 	Status change detected: running
+8:39:10 PM  [mysql] 	Status change detected: stopped
+8:39:10 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+8:39:10 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+8:39:10 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+8:39:10 PM  [mysql] 	Press the Logs button to view error logs and check
+8:39:10 PM  [mysql] 	the Windows Event Viewer for more clues
+8:39:10 PM  [mysql] 	If you need more help, copy and post this
+8:39:10 PM  [mysql] 	entire log window on the forums
+8:42:41 PM  [main] 	Deinitializing Modules
+8:42:41 PM  [main] 	Deinitializing Control Panel
+
+8:27:14 PM  [main] 	Initializing Control Panel
+8:27:14 PM  [main] 	Windows Version:  Enterprise  64-bit
+8:27:14 PM  [main] 	XAMPP Version: 8.2.12
+8:27:14 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+8:27:14 PM  [main] 	You are not running with administrator rights! This will work for
+8:27:14 PM  [main] 	most application stuff but whenever you do something with services
+8:27:14 PM  [main] 	there will be a security dialogue or things will break! So think 
+8:27:14 PM  [main] 	about running this application with administrator rights!
+8:27:14 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+8:27:14 PM  [main] 	Checking for prerequisites
+8:27:15 PM  [main] 	All prerequisites found
+8:27:15 PM  [main] 	Initializing Modules
+8:27:15 PM  [main] 	Starting Check-Timer
+8:27:15 PM  [main] 	Control Panel Ready
+8:27:17 PM  [Apache] 	Attempting to start Apache app...
+8:27:18 PM  [Apache] 	Status change detected: running
+8:27:19 PM  [mysql] 	Attempting to start MySQL service...
+8:28:29 PM  [mysql] 	Status change detected: running
+8:28:34 PM  [mysql] 	Status change detected: stopped
+8:28:34 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+8:28:34 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+8:28:34 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+8:28:34 PM  [mysql] 	Press the Logs button to view error logs and check
+8:28:34 PM  [mysql] 	the Windows Event Viewer for more clues
+8:28:34 PM  [mysql] 	If you need more help, copy and post this
+8:28:34 PM  [mysql] 	entire log window on the forums
+8:36:16 PM  [Apache] 	Attempting to stop Apache (PID: 1204)
+8:36:16 PM  [Apache] 	Attempting to stop Apache (PID: 3404)
+8:36:16 PM  [Apache] 	Status change detected: stopped
+8:38:25 PM  [mysql] 	Status change detected: running
+8:38:30 PM  [mysql] 	Status change detected: stopped
+8:38:30 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+8:38:30 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+8:38:30 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+8:38:30 PM  [mysql] 	Press the Logs button to view error logs and check
+8:38:30 PM  [mysql] 	the Windows Event Viewer for more clues
+8:38:30 PM  [mysql] 	If you need more help, copy and post this
+8:38:30 PM  [mysql] 	entire log window on the forums
+8:39:05 PM  [mysql] 	Status change detected: running
+8:39:10 PM  [mysql] 	Status change detected: stopped
+8:39:10 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+8:39:10 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+8:39:10 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+8:39:10 PM  [mysql] 	Press the Logs button to view error logs and check
+8:39:10 PM  [mysql] 	the Windows Event Viewer for more clues
+8:39:10 PM  [mysql] 	If you need more help, copy and post this
+8:39:10 PM  [mysql] 	entire log window on the forums
+8:42:44 PM  [main] 	Deinitializing Modules
+8:42:44 PM  [main] 	Deinitializing Control Panel
+
+8:05:37 PM  [main] 	Initializing Control Panel
+8:05:37 PM  [main] 	Windows Version:  Enterprise  64-bit
+8:05:37 PM  [main] 	XAMPP Version: 8.2.12
+8:05:37 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+8:05:37 PM  [main] 	Running with Administrator rights - good!
+8:05:37 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+8:05:37 PM  [main] 	Checking for prerequisites
+8:05:37 PM  [main] 	All prerequisites found
+8:05:37 PM  [main] 	Initializing Modules
+8:05:37 PM  [Apache] 	XAMPP Apache is already running on port 80
+8:05:37 PM  [Apache] 	XAMPP Apache is already running on port 443
+8:05:37 PM  [main] 	Starting Check-Timer
+8:05:37 PM  [main] 	Control Panel Ready
+8:05:43 PM  [mysql] 	Attempting to start MySQL service...
+8:05:44 PM  [mysql] 	Status change detected: running
+8:05:49 PM  [mysql] 	Status change detected: stopped
+8:05:49 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+8:05:49 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+8:05:49 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+8:05:49 PM  [mysql] 	Press the Logs button to view error logs and check
+8:05:49 PM  [mysql] 	the Windows Event Viewer for more clues
+8:05:49 PM  [mysql] 	If you need more help, copy and post this
+8:05:49 PM  [mysql] 	entire log window on the forums
+8:08:03 PM  [mysql] 	Attempting to start MySQL service...
+8:08:03 PM  [mysql] 	Status change detected: running
+8:08:08 PM  [mysql] 	Status change detected: stopped
+8:08:08 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+8:08:08 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+8:08:08 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+8:08:08 PM  [mysql] 	Press the Logs button to view error logs and check
+8:08:08 PM  [mysql] 	the Windows Event Viewer for more clues
+8:08:08 PM  [mysql] 	If you need more help, copy and post this
+8:08:08 PM  [mysql] 	entire log window on the forums
+8:14:31 PM  [mysql] 	Attempting to start MySQL service...
+8:14:32 PM  [mysql] 	Status change detected: running
+8:14:37 PM  [mysql] 	Status change detected: stopped
+8:14:37 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+8:14:37 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+8:14:37 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+8:14:37 PM  [mysql] 	Press the Logs button to view error logs and check
+8:14:37 PM  [mysql] 	the Windows Event Viewer for more clues
+8:14:37 PM  [mysql] 	If you need more help, copy and post this
+8:14:37 PM  [mysql] 	entire log window on the forums
+8:19:07 PM  [mysql] 	Attempting to start MySQL service...
+8:19:07 PM  [mysql] 	Status change detected: running
+8:19:14 PM  [mysql] 	Status change detected: stopped
+8:19:14 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+8:19:14 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+8:19:14 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+8:19:14 PM  [mysql] 	Press the Logs button to view error logs and check
+8:19:14 PM  [mysql] 	the Windows Event Viewer for more clues
+8:19:14 PM  [mysql] 	If you need more help, copy and post this
+8:19:14 PM  [mysql] 	entire log window on the forums
+8:19:17 PM  [mysql] 	Attempting to start MySQL service...
+8:19:18 PM  [mysql] 	Status change detected: running
+8:19:24 PM  [mysql] 	Status change detected: stopped
+8:19:24 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+8:19:24 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+8:19:24 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+8:19:24 PM  [mysql] 	Press the Logs button to view error logs and check
+8:19:24 PM  [mysql] 	the Windows Event Viewer for more clues
+8:19:24 PM  [mysql] 	If you need more help, copy and post this
+8:19:24 PM  [mysql] 	entire log window on the forums
+8:19:53 PM  [mysql] 	Attempting to start MySQL service...
+8:19:54 PM  [mysql] 	Status change detected: running
+8:20:00 PM  [mysql] 	Status change detected: stopped
+8:20:00 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+8:20:00 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+8:20:00 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+8:20:00 PM  [mysql] 	Press the Logs button to view error logs and check
+8:20:00 PM  [mysql] 	the Windows Event Viewer for more clues
+8:20:00 PM  [mysql] 	If you need more help, copy and post this
+8:20:00 PM  [mysql] 	entire log window on the forums
+8:26:25 PM  [Apache] 	Attempting to stop Apache (PID: 10572)
+8:26:25 PM  [Apache] 	Attempting to stop Apache (PID: 14156)
+8:26:26 PM  [Apache] 	Status change detected: stopped
+8:27:17 PM  [Apache] 	Status change detected: running
+8:28:29 PM  [mysql] 	Status change detected: running
+8:28:34 PM  [mysql] 	Status change detected: stopped
+8:28:34 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+8:28:34 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+8:28:34 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+8:28:34 PM  [mysql] 	Press the Logs button to view error logs and check
+8:28:34 PM  [mysql] 	the Windows Event Viewer for more clues
+8:28:34 PM  [mysql] 	If you need more help, copy and post this
+8:28:34 PM  [mysql] 	entire log window on the forums
+8:36:16 PM  [Apache] 	Status change detected: stopped
+8:38:23 PM  [Apache] 	Status change detected: running
+8:38:25 PM  [mysql] 	Status change detected: running
+8:38:30 PM  [mysql] 	Status change detected: stopped
+8:38:30 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+8:38:30 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+8:38:30 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+8:38:30 PM  [mysql] 	Press the Logs button to view error logs and check
+8:38:30 PM  [mysql] 	the Windows Event Viewer for more clues
+8:38:30 PM  [mysql] 	If you need more help, copy and post this
+8:38:30 PM  [mysql] 	entire log window on the forums
+8:39:04 PM  [mysql] 	Status change detected: running
+8:39:09 PM  [mysql] 	Status change detected: stopped
+8:39:09 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+8:39:09 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+8:39:09 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+8:39:09 PM  [mysql] 	Press the Logs button to view error logs and check
+8:39:09 PM  [mysql] 	the Windows Event Viewer for more clues
+8:39:09 PM  [mysql] 	If you need more help, copy and post this
+8:39:09 PM  [mysql] 	entire log window on the forums
+8:42:29 PM  [Apache] 	Status change detected: stopped
+8:42:48 PM  [main] 	Deinitializing Modules
+8:42:48 PM  [main] 	Deinitializing Control Panel
+
+8:44:08 PM  [main] 	Initializing Control Panel
+8:44:08 PM  [main] 	Windows Version:  Enterprise  64-bit
+8:44:08 PM  [main] 	XAMPP Version: 8.2.12
+8:44:08 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+8:44:08 PM  [main] 	Running with Administrator rights - good!
+8:44:08 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+8:44:08 PM  [main] 	Checking for prerequisites
+8:44:08 PM  [main] 	All prerequisites found
+8:44:08 PM  [main] 	Initializing Modules
+8:44:08 PM  [main] 	Starting Check-Timer
+8:44:08 PM  [main] 	Control Panel Ready
+8:44:14 PM  [Apache] 	Attempting to start Apache app...
+8:44:15 PM  [Apache] 	Status change detected: running
+8:44:16 PM  [mysql] 	Attempting to start MySQL service...
+8:44:17 PM  [mysql] 	Status change detected: running
+8:44:23 PM  [mysql] 	Status change detected: stopped
+8:44:23 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+8:44:23 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+8:44:23 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+8:44:23 PM  [mysql] 	Press the Logs button to view error logs and check
+8:44:23 PM  [mysql] 	the Windows Event Viewer for more clues
+8:44:23 PM  [mysql] 	If you need more help, copy and post this
+8:44:23 PM  [mysql] 	entire log window on the forums
+8:48:32 PM  [mysql] 	Attempting to start MySQL service...
+8:48:32 PM  [mysql] 	Status change detected: running
+8:48:37 PM  [mysql] 	Status change detected: stopped
+8:48:37 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+8:48:37 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+8:48:37 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+8:48:37 PM  [mysql] 	Press the Logs button to view error logs and check
+8:48:37 PM  [mysql] 	the Windows Event Viewer for more clues
+8:48:37 PM  [mysql] 	If you need more help, copy and post this
+8:48:37 PM  [mysql] 	entire log window on the forums
+8:48:39 PM  [mysql] 	Attempting to start MySQL service...
+8:48:39 PM  [mysql] 	Status change detected: running
+8:48:44 PM  [mysql] 	Status change detected: stopped
+8:48:44 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+8:48:44 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+8:48:44 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+8:48:44 PM  [mysql] 	Press the Logs button to view error logs and check
+8:48:44 PM  [mysql] 	the Windows Event Viewer for more clues
+8:48:44 PM  [mysql] 	If you need more help, copy and post this
+8:48:44 PM  [mysql] 	entire log window on the forums
+8:48:57 PM  [mysql] 	Attempting to start MySQL service...
+8:48:58 PM  [mysql] 	Status change detected: running
+8:49:02 PM  [mysql] 	Status change detected: stopped
+8:49:02 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+8:49:02 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+8:49:02 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+8:49:02 PM  [mysql] 	Press the Logs button to view error logs and check
+8:49:02 PM  [mysql] 	the Windows Event Viewer for more clues
+8:49:03 PM  [mysql] 	If you need more help, copy and post this
+8:49:03 PM  [mysql] 	entire log window on the forums
+8:51:41 PM  [Apache] 	Attempting to stop Apache (PID: 3960)
+8:51:41 PM  [Apache] 	Attempting to stop Apache (PID: 13544)
+8:51:41 PM  [Apache] 	Status change detected: stopped
+8:51:49 PM  [main] 	Deinitializing Modules
+8:51:49 PM  [main] 	Deinitializing Control Panel
+
+8:52:27 PM  [main] 	Initializing Control Panel
+8:52:27 PM  [main] 	Windows Version:  Enterprise  64-bit
+8:52:27 PM  [main] 	XAMPP Version: 8.2.12
+8:52:27 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+8:52:27 PM  [main] 	Running with Administrator rights - good!
+8:52:27 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+8:52:27 PM  [main] 	Checking for prerequisites
+8:52:27 PM  [main] 	All prerequisites found
+8:52:27 PM  [main] 	Initializing Modules
+8:52:27 PM  [main] 	Starting Check-Timer
+8:52:27 PM  [main] 	Control Panel Ready
+8:52:29 PM  [Apache] 	Attempting to start Apache app...
+8:52:30 PM  [Apache] 	Status change detected: running
+8:52:35 PM  [mysql] 	Attempting to start MySQL service...
+8:52:36 PM  [mysql] 	Status change detected: running
+8:52:41 PM  [mysql] 	Status change detected: stopped
+8:52:41 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+8:52:41 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+8:52:41 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+8:52:41 PM  [mysql] 	Press the Logs button to view error logs and check
+8:52:41 PM  [mysql] 	the Windows Event Viewer for more clues
+8:52:41 PM  [mysql] 	If you need more help, copy and post this
+8:52:41 PM  [mysql] 	entire log window on the forums
+8:55:19 PM  [mysql] 	Attempting to start MySQL service...
+8:55:19 PM  [mysql] 	Status change detected: running
+8:55:24 PM  [mysql] 	Status change detected: stopped
+8:55:24 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+8:55:24 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+8:55:24 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+8:55:24 PM  [mysql] 	Press the Logs button to view error logs and check
+8:55:24 PM  [mysql] 	the Windows Event Viewer for more clues
+8:55:24 PM  [mysql] 	If you need more help, copy and post this
+8:55:24 PM  [mysql] 	entire log window on the forums
+8:55:26 PM  [Apache] 	Attempting to stop Apache (PID: 14044)
+8:55:26 PM  [Apache] 	Attempting to stop Apache (PID: 12908)
+8:55:27 PM  [Apache] 	Status change detected: stopped
+9:00:34 PM  [Apache] 	Status change detected: running
+9:00:36 PM  [mysql] 	Status change detected: running
+9:00:41 PM  [mysql] 	Status change detected: stopped
+9:00:41 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+9:00:41 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+9:00:41 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+9:00:41 PM  [mysql] 	Press the Logs button to view error logs and check
+9:00:41 PM  [mysql] 	the Windows Event Viewer for more clues
+9:00:41 PM  [mysql] 	If you need more help, copy and post this
+9:00:41 PM  [mysql] 	entire log window on the forums
+9:03:15 PM  [mysql] 	Status change detected: running
+9:05:27 PM  [mysql] 	Status change detected: stopped
+9:05:27 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+9:05:27 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+9:05:27 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+9:05:27 PM  [mysql] 	Press the Logs button to view error logs and check
+9:05:27 PM  [mysql] 	the Windows Event Viewer for more clues
+9:05:27 PM  [mysql] 	If you need more help, copy and post this
+9:05:27 PM  [mysql] 	entire log window on the forums
+9:05:29 PM  [mysql] 	Status change detected: running
+9:28:56 PM  [mysql] 	Status change detected: stopped
+9:28:56 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+9:28:56 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+9:28:56 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+9:28:56 PM  [mysql] 	Press the Logs button to view error logs and check
+9:28:56 PM  [mysql] 	the Windows Event Viewer for more clues
+9:28:56 PM  [mysql] 	If you need more help, copy and post this
+9:28:56 PM  [mysql] 	entire log window on the forums
+9:29:30 PM  [mysql] 	Status change detected: running
+9:29:35 PM  [mysql] 	Status change detected: stopped
+9:29:35 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+9:29:35 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+9:29:35 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+9:29:35 PM  [mysql] 	Press the Logs button to view error logs and check
+9:29:35 PM  [mysql] 	the Windows Event Viewer for more clues
+9:29:35 PM  [mysql] 	If you need more help, copy and post this
+9:29:35 PM  [mysql] 	entire log window on the forums
+9:29:45 PM  [mysql] 	Status change detected: running
+9:30:00 PM  [mysql] 	Status change detected: stopped
+9:30:00 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+9:30:00 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+9:30:00 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+9:30:00 PM  [mysql] 	Press the Logs button to view error logs and check
+9:30:00 PM  [mysql] 	the Windows Event Viewer for more clues
+9:30:00 PM  [mysql] 	If you need more help, copy and post this
+9:30:00 PM  [mysql] 	entire log window on the forums
+9:30:05 PM  [mysql] 	Status change detected: running
+9:30:35 PM  [mysql] 	Status change detected: stopped
+9:30:35 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+9:30:35 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+9:30:35 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+9:30:35 PM  [mysql] 	Press the Logs button to view error logs and check
+9:30:35 PM  [mysql] 	the Windows Event Viewer for more clues
+9:30:35 PM  [mysql] 	If you need more help, copy and post this
+9:30:35 PM  [mysql] 	entire log window on the forums
+9:41:47 PM  [Apache] 	Status change detected: stopped
+9:41:49 PM  [Apache] 	Status change detected: running
+9:41:50 PM  [mysql] 	Status change detected: running
+12:47:55 AM  [Apache] 	Status change detected: stopped
+12:47:58 AM  [mysql] 	Status change detected: stopped
+12:47:58 AM  [mysql] 	Error: MySQL shutdown unexpectedly.
+12:47:58 AM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+12:47:58 AM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+12:47:58 AM  [mysql] 	Press the Logs button to view error logs and check
+12:47:58 AM  [mysql] 	the Windows Event Viewer for more clues
+12:47:58 AM  [mysql] 	If you need more help, copy and post this
+12:47:58 AM  [mysql] 	entire log window on the forums
+12:48:31 AM  [main] 	Deinitializing Modules
+12:48:31 AM  [main] 	Deinitializing Control Panel
+
+9:00:29 PM  [main] 	Initializing Control Panel
+9:00:29 PM  [main] 	Windows Version:  Enterprise  64-bit
+9:00:29 PM  [main] 	XAMPP Version: 8.2.12
+9:00:29 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+9:00:29 PM  [main] 	Running with Administrator rights - good!
+9:00:29 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+9:00:29 PM  [main] 	Checking for prerequisites
+9:00:29 PM  [main] 	All prerequisites found
+9:00:29 PM  [main] 	Initializing Modules
+9:00:29 PM  [main] 	Starting Check-Timer
+9:00:29 PM  [main] 	Control Panel Ready
+9:00:34 PM  [Apache] 	Attempting to start Apache app...
+9:00:34 PM  [Apache] 	Status change detected: running
+9:00:36 PM  [mysql] 	Attempting to start MySQL service...
+9:00:36 PM  [mysql] 	Status change detected: running
+9:00:41 PM  [mysql] 	Status change detected: stopped
+9:00:41 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+9:00:41 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+9:00:41 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+9:00:41 PM  [mysql] 	Press the Logs button to view error logs and check
+9:00:41 PM  [mysql] 	the Windows Event Viewer for more clues
+9:00:41 PM  [mysql] 	If you need more help, copy and post this
+9:00:41 PM  [mysql] 	entire log window on the forums
+9:03:15 PM  [mysql] 	Attempting to start MySQL service...
+9:03:16 PM  [mysql] 	Status change detected: running
+9:03:16 PM  [mysql] 	Attempting to stop MySQL service...
+9:03:17 PM  [mysql] 	Attempting to stop MySQL service...
+9:05:26 PM  [mysql] 	Attempting to stop MySQL service...
+9:05:27 PM  [mysql] 	Status change detected: stopped
+9:05:28 PM  [mysql] 	Attempting to start MySQL service...
+9:05:29 PM  [mysql] 	Status change detected: running
+9:28:56 PM  [mysql] 	Status change detected: stopped
+9:28:56 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+9:28:56 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+9:28:56 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+9:28:56 PM  [mysql] 	Press the Logs button to view error logs and check
+9:28:56 PM  [mysql] 	the Windows Event Viewer for more clues
+9:28:56 PM  [mysql] 	If you need more help, copy and post this
+9:28:56 PM  [mysql] 	entire log window on the forums
+9:29:29 PM  [mysql] 	XAMPP MySQL is already running on port 3306
+9:29:29 PM  [mysql] 	Attempting to start MySQL service...
+9:29:30 PM  [mysql] 	Status change detected: running
+9:29:35 PM  [mysql] 	Status change detected: stopped
+9:29:35 PM  [mysql] 	Error: MySQL shutdown unexpectedly.
+9:29:35 PM  [mysql] 	This may be due to a blocked port, missing dependencies, 
+9:29:35 PM  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+9:29:35 PM  [mysql] 	Press the Logs button to view error logs and check
+9:29:35 PM  [mysql] 	the Windows Event Viewer for more clues
+9:29:35 PM  [mysql] 	If you need more help, copy and post this
+9:29:35 PM  [mysql] 	entire log window on the forums
+9:29:44 PM  [mysql] 	Attempting to start MySQL service...
+9:29:45 PM  [mysql] 	Status change detected: running
+9:29:59 PM  [mysql] 	Attempting to stop MySQL service...
+9:30:00 PM  [mysql] 	Status change detected: stopped
+9:30:05 PM  [mysql] 	Attempting to start MySQL service...
+9:30:05 PM  [mysql] 	Status change detected: running
+9:30:33 PM  [mysql] 	Attempting to stop MySQL service...
+9:30:35 PM  [mysql] 	Status change detected: stopped
+9:41:46 PM  [Apache] 	Attempting to stop Apache (PID: 1644)
+9:41:46 PM  [Apache] 	Attempting to stop Apache (PID: 9456)
+9:41:47 PM  [Apache] 	Status change detected: stopped
+9:41:49 PM  [Apache] 	Attempting to start Apache app...
+9:41:49 PM  [Apache] 	Status change detected: running
+9:41:50 PM  [mysql] 	Attempting to start MySQL service...
+9:41:50 PM  [mysql] 	Status change detected: running
+12:47:55 AM  [Apache] 	Attempting to stop Apache (PID: 16036)
+12:47:55 AM  [Apache] 	Attempting to stop Apache (PID: 3724)
+12:47:55 AM  [Apache] 	Status change detected: stopped
+12:47:57 AM  [mysql] 	Attempting to stop MySQL service...
+12:47:58 AM  [mysql] 	Status change detected: stopped
+12:48:31 AM  [main] 	Deinitializing Modules
+12:48:31 AM  [main] 	Deinitializing Control Panel
+
+10:51:04 PM  [main] 	Initializing Control Panel
+10:51:04 PM  [main] 	Windows Version:  Enterprise  64-bit
+10:51:04 PM  [main] 	XAMPP Version: 8.2.12
+10:51:04 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+10:51:04 PM  [main] 	You are not running with administrator rights! This will work for
+10:51:04 PM  [main] 	most application stuff but whenever you do something with services
+10:51:04 PM  [main] 	there will be a security dialogue or things will break! So think 
+10:51:04 PM  [main] 	about running this application with administrator rights!
+10:51:04 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+10:51:04 PM  [main] 	Checking for prerequisites
+10:51:11 PM  [main] 	All prerequisites found
+10:51:11 PM  [main] 	Initializing Modules
+10:51:12 PM  [main] 	Starting Check-Timer
+10:51:12 PM  [main] 	Control Panel Ready
+10:51:17 PM  [Apache] 	Attempting to start Apache app...
+10:51:18 PM  [Apache] 	Status change detected: running
+10:51:19 PM  [mysql] 	Attempting to start MySQL service...
+10:51:25 PM  [mysql] 	There may be an error, return code: 1223 - The operation was canceled by the user.
+10:51:27 PM  [mysql] 	Attempting to start MySQL service...
+10:51:33 PM  [mysql] 	Status change detected: running
+1:18:07 AM  [Apache] 	Attempting to stop Apache (PID: 1960)
+1:18:07 AM  [Apache] 	Attempting to stop Apache (PID: 18840)
+1:18:07 AM  [Apache] 	Status change detected: stopped
+1:18:08 AM  [mysql] 	Attempting to stop MySQL service...
+1:18:14 AM  [mysql] 	Status change detected: stopped
+1:19:20 AM  [main] 	Deinitializing Modules
+1:19:20 AM  [main] 	Deinitializing Control Panel
+
+6:43:54 AM  [main] 	Initializing Control Panel
+6:43:54 AM  [main] 	Windows Version:  Enterprise  64-bit
+6:43:54 AM  [main] 	XAMPP Version: 8.2.12
+6:43:54 AM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+6:43:54 AM  [main] 	You are not running with administrator rights! This will work for
+6:43:54 AM  [main] 	most application stuff but whenever you do something with services
+6:43:54 AM  [main] 	there will be a security dialogue or things will break! So think 
+6:43:54 AM  [main] 	about running this application with administrator rights!
+6:43:54 AM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+6:43:54 AM  [main] 	Checking for prerequisites
+6:43:59 AM  [main] 	All prerequisites found
+6:43:59 AM  [main] 	Initializing Modules
+6:43:59 AM  [main] 	Starting Check-Timer
+6:43:59 AM  [main] 	Control Panel Ready
+6:44:01 AM  [Apache] 	Attempting to start Apache app...
+6:44:02 AM  [Apache] 	Status change detected: running
+6:44:02 AM  [mysql] 	Attempting to start MySQL service...
+6:46:10 AM  [mysql] 	Status change detected: running
+1:09:13 AM  [Apache] 	Attempting to stop Apache (PID: 9876)
+1:09:13 AM  [Apache] 	Attempting to stop Apache (PID: 1128)
+1:09:13 AM  [Apache] 	Status change detected: stopped
+1:09:14 AM  [mysql] 	Attempting to stop MySQL service...
+1:09:20 AM  [mysql] 	Status change detected: stopped
+1:09:36 AM  [main] 	Deinitializing Modules
+1:09:36 AM  [main] 	Deinitializing Control Panel
+
+8:18:54 PM  [main] 	Initializing Control Panel
+8:18:54 PM  [main] 	Windows Version:  Enterprise  64-bit
+8:18:54 PM  [main] 	XAMPP Version: 8.2.12
+8:18:54 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+8:18:54 PM  [main] 	You are not running with administrator rights! This will work for
+8:18:54 PM  [main] 	most application stuff but whenever you do something with services
+8:18:54 PM  [main] 	there will be a security dialogue or things will break! So think 
+8:18:54 PM  [main] 	about running this application with administrator rights!
+8:18:54 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+8:18:54 PM  [main] 	Checking for prerequisites
+8:18:57 PM  [main] 	All prerequisites found
+8:18:57 PM  [main] 	Initializing Modules
+8:18:57 PM  [main] 	Starting Check-Timer
+8:18:57 PM  [main] 	Control Panel Ready
+8:19:02 PM  [Apache] 	Attempting to start Apache app...
+8:19:02 PM  [Apache] 	Status change detected: running
+8:19:03 PM  [mysql] 	Attempting to start MySQL service...
+8:19:12 PM  [mysql] 	Status change detected: running
+8:55:48 PM  [Apache] 	Attempting to stop Apache (PID: 6648)
+8:55:48 PM  [Apache] 	Attempting to stop Apache (PID: 17448)
+8:55:49 PM  [Apache] 	Status change detected: stopped
+8:55:50 PM  [mysql] 	Attempting to stop MySQL service...
+8:55:55 PM  [mysql] 	Status change detected: stopped
+8:56:10 PM  [main] 	Deinitializing Modules
+8:56:10 PM  [main] 	Deinitializing Control Panel
+
+9:00:30 PM  [main] 	Initializing Control Panel
+9:00:30 PM  [main] 	Windows Version:  Enterprise  64-bit
+9:00:30 PM  [main] 	XAMPP Version: 8.2.12
+9:00:30 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+9:00:30 PM  [main] 	You are not running with administrator rights! This will work for
+9:00:30 PM  [main] 	most application stuff but whenever you do something with services
+9:00:30 PM  [main] 	there will be a security dialogue or things will break! So think 
+9:00:30 PM  [main] 	about running this application with administrator rights!
+9:00:30 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+9:00:30 PM  [main] 	Checking for prerequisites
+9:00:35 PM  [main] 	All prerequisites found
+9:00:35 PM  [main] 	Initializing Modules
+9:00:35 PM  [mysql] 	XAMPP MySQL Service is already running on port 3306
+9:00:35 PM  [main] 	Starting Check-Timer
+9:00:35 PM  [main] 	Control Panel Ready
+9:00:37 PM  [Apache] 	Attempting to start Apache app...
+9:00:37 PM  [Apache] 	Status change detected: running
+12:56:57 AM  [Apache] 	Attempting to stop Apache (PID: 15604)
+12:56:57 AM  [Apache] 	Attempting to stop Apache (PID: 16028)
+12:56:57 AM  [Apache] 	Status change detected: stopped
+12:56:59 AM  [mysql] 	Attempting to stop MySQL service...
+12:57:06 AM  [mysql] 	Status change detected: stopped
+12:57:22 AM  [main] 	Deinitializing Modules
+12:57:22 AM  [main] 	Deinitializing Control Panel
+
+6:54:15 PM  [main] 	Initializing Control Panel
+6:54:15 PM  [main] 	Windows Version:  Enterprise  64-bit
+6:54:15 PM  [main] 	XAMPP Version: 8.2.12
+6:54:15 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+6:54:15 PM  [main] 	You are not running with administrator rights! This will work for
+6:54:15 PM  [main] 	most application stuff but whenever you do something with services
+6:54:15 PM  [main] 	there will be a security dialogue or things will break! So think 
+6:54:15 PM  [main] 	about running this application with administrator rights!
+6:54:15 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+6:54:15 PM  [main] 	Checking for prerequisites
+6:54:20 PM  [main] 	All prerequisites found
+6:54:20 PM  [main] 	Initializing Modules
+6:54:20 PM  [main] 	Starting Check-Timer
+6:54:20 PM  [main] 	Control Panel Ready
+6:54:23 PM  [Apache] 	Attempting to start Apache app...
+6:54:24 PM  [Apache] 	Status change detected: running
+6:54:24 PM  [mysql] 	Attempting to start MySQL service...
+6:54:31 PM  [mysql] 	Status change detected: running
+12:51:13 AM  [Apache] 	Attempting to stop Apache (PID: 18088)
+12:51:13 AM  [Apache] 	Attempting to stop Apache (PID: 14872)
+12:51:14 AM  [Apache] 	Status change detected: stopped
+12:51:14 AM  [mysql] 	Attempting to stop MySQL service...
+12:51:18 AM  [mysql] 	Status change detected: stopped
+12:51:36 AM  [main] 	Deinitializing Modules
+12:51:36 AM  [main] 	Deinitializing Control Panel
+
+6:40:14 PM  [main] 	Initializing Control Panel
+6:40:14 PM  [main] 	Windows Version:  Enterprise  64-bit
+6:40:14 PM  [main] 	XAMPP Version: 8.2.12
+6:40:14 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+6:40:14 PM  [main] 	You are not running with administrator rights! This will work for
+6:40:14 PM  [main] 	most application stuff but whenever you do something with services
+6:40:14 PM  [main] 	there will be a security dialogue or things will break! So think 
+6:40:14 PM  [main] 	about running this application with administrator rights!
+6:40:14 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+6:40:14 PM  [main] 	Checking for prerequisites
+6:40:19 PM  [main] 	All prerequisites found
+6:40:19 PM  [main] 	Initializing Modules
+6:40:19 PM  [main] 	Starting Check-Timer
+6:40:19 PM  [main] 	Control Panel Ready
+6:40:56 PM  [Apache] 	Attempting to start Apache app...
+6:40:56 PM  [Apache] 	Status change detected: running
+6:40:57 PM  [mysql] 	Attempting to start MySQL service...
+6:41:03 PM  [mysql] 	Status change detected: running
+9:26:40 PM  [Apache] 	Attempting to stop Apache (PID: 17988)
+9:26:40 PM  [Apache] 	Attempting to stop Apache (PID: 3440)
+9:26:40 PM  [Apache] 	Status change detected: stopped
+9:26:44 PM  [mysql] 	Attempting to stop MySQL service...
+9:26:49 PM  [mysql] 	Status change detected: stopped
+9:26:59 PM  [main] 	Deinitializing Modules
+9:26:59 PM  [main] 	Deinitializing Control Panel
+
+9:44:20 PM  [main] 	Initializing Control Panel
+9:44:20 PM  [main] 	Windows Version:  Enterprise  64-bit
+9:44:20 PM  [main] 	XAMPP Version: 8.2.12
+9:44:20 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+9:44:20 PM  [main] 	You are not running with administrator rights! This will work for
+9:44:20 PM  [main] 	most application stuff but whenever you do something with services
+9:44:20 PM  [main] 	there will be a security dialogue or things will break! So think 
+9:44:20 PM  [main] 	about running this application with administrator rights!
+9:44:20 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+9:44:20 PM  [main] 	Checking for prerequisites
+9:44:22 PM  [main] 	All prerequisites found
+9:44:22 PM  [main] 	Initializing Modules
+9:44:22 PM  [main] 	Starting Check-Timer
+9:44:22 PM  [main] 	Control Panel Ready
+9:44:24 PM  [Apache] 	Attempting to start Apache app...
+9:44:24 PM  [Apache] 	Status change detected: running
+9:44:25 PM  [mysql] 	Attempting to start MySQL service...
+9:44:31 PM  [mysql] 	Status change detected: running
+12:54:10 AM  [Apache] 	Attempting to stop Apache (PID: 18620)
+12:54:10 AM  [Apache] 	Attempting to stop Apache (PID: 6156)
+12:54:11 AM  [Apache] 	Status change detected: stopped
+12:54:13 AM  [mysql] 	Attempting to stop MySQL service...
+12:54:17 AM  [mysql] 	Status change detected: stopped
+12:54:33 AM  [main] 	Deinitializing Modules
+12:54:33 AM  [main] 	Deinitializing Control Panel
+
+2:58:44 PM  [main] 	Initializing Control Panel
+2:58:44 PM  [main] 	Windows Version:  Enterprise  64-bit
+2:58:44 PM  [main] 	XAMPP Version: 8.2.12
+2:58:44 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+2:58:44 PM  [main] 	You are not running with administrator rights! This will work for
+2:58:44 PM  [main] 	most application stuff but whenever you do something with services
+2:58:44 PM  [main] 	there will be a security dialogue or things will break! So think 
+2:58:44 PM  [main] 	about running this application with administrator rights!
+2:58:44 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+2:58:45 PM  [main] 	Checking for prerequisites
+2:58:46 PM  [main] 	All prerequisites found
+2:58:46 PM  [main] 	Initializing Modules
+2:58:46 PM  [main] 	Starting Check-Timer
+2:58:46 PM  [main] 	Control Panel Ready
+2:58:51 PM  [Apache] 	Attempting to start Apache app...
+2:58:51 PM  [Apache] 	Status change detected: running
+2:58:52 PM  [mysql] 	Attempting to start MySQL service...
+2:58:58 PM  [mysql] 	Status change detected: running
+12:58:20 AM  [Apache] 	Attempting to stop Apache (PID: 6880)
+12:58:20 AM  [Apache] 	Attempting to stop Apache (PID: 17680)
+12:58:20 AM  [Apache] 	Status change detected: stopped
+12:58:21 AM  [mysql] 	Attempting to stop MySQL service...
+12:58:25 AM  [mysql] 	Status change detected: stopped
+12:58:50 AM  [main] 	Deinitializing Modules
+12:58:50 AM  [main] 	Deinitializing Control Panel
+
+3:13:49 PM  [main] 	Initializing Control Panel
+3:13:49 PM  [main] 	Windows Version:  Enterprise  64-bit
+3:13:50 PM  [main] 	XAMPP Version: 8.2.12
+3:13:50 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+3:13:50 PM  [main] 	You are not running with administrator rights! This will work for
+3:13:50 PM  [main] 	most application stuff but whenever you do something with services
+3:13:50 PM  [main] 	there will be a security dialogue or things will break! So think 
+3:13:50 PM  [main] 	about running this application with administrator rights!
+3:13:50 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+3:13:50 PM  [main] 	Checking for prerequisites
+3:13:54 PM  [main] 	All prerequisites found
+3:13:54 PM  [main] 	Initializing Modules
+3:13:54 PM  [main] 	Starting Check-Timer
+3:13:54 PM  [main] 	Control Panel Ready
+3:15:16 PM  [Apache] 	Attempting to start Apache app...
+3:15:16 PM  [Apache] 	Status change detected: running
+3:15:16 PM  [mysql] 	Attempting to start MySQL service...
+3:15:21 PM  [mysql] 	Status change detected: running
+12:22:54 AM  [Apache] 	Attempting to stop Apache (PID: 13868)
+12:22:54 AM  [Apache] 	Attempting to stop Apache (PID: 4512)
+12:22:54 AM  [Apache] 	Status change detected: stopped
+12:22:55 AM  [mysql] 	Attempting to stop MySQL service...
+12:22:59 AM  [mysql] 	Status change detected: stopped
+12:23:12 AM  [main] 	Deinitializing Modules
+12:23:12 AM  [main] 	Deinitializing Control Panel
+
+6:31:51 PM  [main] 	Initializing Control Panel
+6:31:51 PM  [main] 	Windows Version:  Enterprise  64-bit
+6:31:51 PM  [main] 	XAMPP Version: 8.2.12
+6:31:51 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+6:31:51 PM  [main] 	You are not running with administrator rights! This will work for
+6:31:51 PM  [main] 	most application stuff but whenever you do something with services
+6:31:51 PM  [main] 	there will be a security dialogue or things will break! So think 
+6:31:51 PM  [main] 	about running this application with administrator rights!
+6:31:51 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+6:31:51 PM  [main] 	Checking for prerequisites
+6:31:56 PM  [main] 	All prerequisites found
+6:31:56 PM  [main] 	Initializing Modules
+6:31:56 PM  [main] 	Starting Check-Timer
+6:31:56 PM  [main] 	Control Panel Ready
+6:33:24 PM  [Apache] 	Attempting to start Apache app...
+6:33:24 PM  [Apache] 	Status change detected: running
+6:33:25 PM  [mysql] 	Attempting to start MySQL service...
+6:33:32 PM  [mysql] 	Status change detected: running
+1:04:31 AM  [Apache] 	Attempting to stop Apache (PID: 11560)
+1:04:31 AM  [Apache] 	Attempting to stop Apache (PID: 2388)
+1:04:31 AM  [Apache] 	Status change detected: stopped
+1:04:31 AM  [mysql] 	Attempting to stop MySQL service...
+1:04:36 AM  [mysql] 	Status change detected: stopped
+1:04:44 AM  [main] 	Deinitializing Modules
+1:04:44 AM  [main] 	Deinitializing Control Panel
+
+12:45:43 AM  [main] 	Initializing Control Panel
+12:45:43 AM  [main] 	Windows Version:  Enterprise  64-bit
+12:45:43 AM  [main] 	XAMPP Version: 8.2.12
+12:45:43 AM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+12:45:43 AM  [main] 	You are not running with administrator rights! This will work for
+12:45:43 AM  [main] 	most application stuff but whenever you do something with services
+12:45:43 AM  [main] 	there will be a security dialogue or things will break! So think 
+12:45:43 AM  [main] 	about running this application with administrator rights!
+12:45:43 AM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+12:45:43 AM  [main] 	Checking for prerequisites
+12:45:45 AM  [main] 	All prerequisites found
+12:45:45 AM  [main] 	Initializing Modules
+12:45:45 AM  [main] 	Starting Check-Timer
+12:45:45 AM  [main] 	Control Panel Ready
+12:45:48 AM  [Apache] 	Attempting to start Apache app...
+12:45:48 AM  [Apache] 	Status change detected: running
+12:45:49 AM  [mysql] 	Attempting to start MySQL service...
+12:45:52 AM  [mysql] 	Status change detected: running
+12:48:37 AM  [Apache] 	Attempting to stop Apache (PID: 16364)
+12:48:37 AM  [Apache] 	Attempting to stop Apache (PID: 7156)
+12:48:37 AM  [Apache] 	Status change detected: stopped
+12:48:38 AM  [mysql] 	Attempting to stop MySQL service...
+12:48:41 AM  [mysql] 	Status change detected: stopped
+12:48:48 AM  [main] 	Deinitializing Modules
+12:48:48 AM  [main] 	Deinitializing Control Panel
+
+5:00:17 PM  [main] 	Initializing Control Panel
+5:00:17 PM  [main] 	Windows Version:  Enterprise  64-bit
+5:00:17 PM  [main] 	XAMPP Version: 8.2.12
+5:00:17 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+5:00:17 PM  [main] 	You are not running with administrator rights! This will work for
+5:00:17 PM  [main] 	most application stuff but whenever you do something with services
+5:00:17 PM  [main] 	there will be a security dialogue or things will break! So think 
+5:00:17 PM  [main] 	about running this application with administrator rights!
+5:00:17 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+5:00:17 PM  [main] 	Checking for prerequisites
+5:00:20 PM  [main] 	All prerequisites found
+5:00:20 PM  [main] 	Initializing Modules
+5:00:21 PM  [main] 	Starting Check-Timer
+5:00:21 PM  [main] 	Control Panel Ready
+5:00:23 PM  [Apache] 	Attempting to start Apache app...
+5:00:23 PM  [Apache] 	Status change detected: running
+5:00:24 PM  [mysql] 	Attempting to start MySQL service...
+5:00:30 PM  [mysql] 	Status change detected: running
+12:38:49 AM  [Apache] 	Attempting to stop Apache (PID: 17380)
+12:38:49 AM  [Apache] 	Attempting to stop Apache (PID: 19260)
+12:38:49 AM  [Apache] 	Status change detected: stopped
+12:38:49 AM  [mysql] 	Attempting to stop MySQL service...
+12:38:54 AM  [mysql] 	Status change detected: stopped
+12:39:04 AM  [main] 	Deinitializing Modules
+12:39:04 AM  [main] 	Deinitializing Control Panel
+
+2:59:27 PM  [main] 	Initializing Control Panel
+2:59:27 PM  [main] 	Windows Version:  Enterprise  64-bit
+2:59:27 PM  [main] 	XAMPP Version: 8.2.12
+2:59:27 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+2:59:27 PM  [main] 	You are not running with administrator rights! This will work for
+2:59:27 PM  [main] 	most application stuff but whenever you do something with services
+2:59:27 PM  [main] 	there will be a security dialogue or things will break! So think 
+2:59:27 PM  [main] 	about running this application with administrator rights!
+2:59:27 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+2:59:27 PM  [main] 	Checking for prerequisites
+2:59:33 PM  [main] 	All prerequisites found
+2:59:33 PM  [main] 	Initializing Modules
+2:59:33 PM  [main] 	Starting Check-Timer
+2:59:33 PM  [main] 	Control Panel Ready
+2:59:35 PM  [Apache] 	Attempting to start Apache app...
+2:59:35 PM  [Apache] 	Status change detected: running
+2:59:36 PM  [mysql] 	Attempting to start MySQL service...
+2:59:42 PM  [mysql] 	Status change detected: running
+1:04:49 AM  [Apache] 	Attempting to stop Apache (PID: 2852)
+1:04:49 AM  [Apache] 	Attempting to stop Apache (PID: 4976)
+1:04:49 AM  [Apache] 	Status change detected: stopped
+1:04:49 AM  [mysql] 	Attempting to stop MySQL service...
+1:04:54 AM  [mysql] 	Status change detected: stopped
+1:05:12 AM  [main] 	Deinitializing Modules
+1:05:12 AM  [main] 	Deinitializing Control Panel
+
+3:46:14 PM  [main] 	Initializing Control Panel
+3:46:14 PM  [main] 	Windows Version:  Enterprise  64-bit
+3:46:14 PM  [main] 	XAMPP Version: 8.2.12
+3:46:14 PM  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+3:46:14 PM  [main] 	You are not running with administrator rights! This will work for
+3:46:14 PM  [main] 	most application stuff but whenever you do something with services
+3:46:14 PM  [main] 	there will be a security dialogue or things will break! So think 
+3:46:14 PM  [main] 	about running this application with administrator rights!
+3:46:14 PM  [main] 	XAMPP Installation Directory: "d:\xampp\"
+3:46:14 PM  [main] 	Checking for prerequisites
+3:46:18 PM  [main] 	All prerequisites found
+3:46:18 PM  [main] 	Initializing Modules
+3:46:18 PM  [mysql] 	XAMPP MySQL Service is already running on port 3306
+3:46:18 PM  [main] 	Starting Check-Timer
+3:46:18 PM  [main] 	Control Panel Ready
+3:46:34 PM  [Apache] 	Attempting to start Apache app...
+3:46:35 PM  [Apache] 	Status change detected: running
+1:27:40 AM  [Apache] 	Attempting to stop Apache (PID: 9424)
+1:27:40 AM  [Apache] 	Attempting to stop Apache (PID: 18776)
+1:27:40 AM  [Apache] 	Status change detected: stopped
+1:27:41 AM  [mysql] 	Attempting to stop MySQL service...
+1:27:46 AM  [mysql] 	Status change detected: stopped
+1:28:05 AM  [main] 	Deinitializing Modules
+1:28:05 AM  [main] 	Deinitializing Control Panel
+
